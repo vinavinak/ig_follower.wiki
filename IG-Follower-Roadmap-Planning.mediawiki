@@ -5,11 +5,11 @@ There will be periodic IG Follower Roadmap planning sessions. These will define 
 |-
 ! Release !! Release Date !! Features Included
 |-
-| IG-Follower.V1 || 03/11/2022 || automatic IG login, the discovery of followers, following process, local test
+| IG-Follower.V1 || 03/27/2022 || automatic IG login, the discovery of followers, following process, local test
 |-
-| IG-Follower.V1.1 || 03/20/2022 || Implement CI/CD workflow 
+| IG-Follower.V1.1 || 04/02/2022 || Implement CI/CD workflow 
 |-
-| IG-Follower.V1.2 || 03/28/2022 || Code/Doc refactor for the first stable release
+| IG-Follower.V1.2 || 05/28/2022 || Code/Doc refactor for the first stable release
 |-
-| IG-Follower.V2 || 04/10/2022 || Use a different way for the chrome driver import and bring up the official CI test 
+| IG-Follower.V2 || 06/20/2022 || Use a different way for the chrome driver import and bring up the official CI test 
 |}
